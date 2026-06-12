@@ -1,0 +1,128 @@
+body {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+main{
+    margin-top: 200px;
+}
+
+.navbar {
+    background: #111;
+    box-shadow: 0 2px 10px rgba(255, 79, 163, .3);
+}
+
+.section-title {
+    color: #ff78bb;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #1b1b1b;
+    color: #fff;
+    border: 1px solid #ff78bb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+
+.btn-pink {
+    background: #ff78bb;
+    color: #fff;
+    border: none;
+}
+
+.btn-pink:hover {
+    background: #ff78bb;
+}
+
+.profile-img {
+    border-radius: 50%;
+    border: 5px solid #ff78bb;
+    box-shadow: 0 0 20px rgba(255, 79, 163, .5);
+}
+
+.skill-card {
+    padding: 20px;
+}
+
+.progress-bar {
+    background: #ff78bb;
+}
+
+.form-control,
+.form-control:focus {
+    background: #222;
+    color: #fff;
+    border: 1px solid #ff78bb;
+}
+
+.accordion-button {
+    background: #222;
+    color: #fff;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #ff78bb;
+    color: #fff;
+}
+
+.shadow-custom {
+    box-shadow: 0 0 15px rgba(255, 79, 163, .4);
+}
+
+.border-custom {
+    border: 2px solid #ff78bb;
+}
+
+.carousel img {
+    height: 500px;
+}
+
+.alert-custom {
+    background: #222;
+    color: #fff;
+    border-left: 5px solid #ff78bb;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #ff78bb;
+}
+
+.nav-link:hover {
+    color: #ff78bb;
+}
+
+.card img {
+    height: 220px;
+}
+
+.contact-info {
+    background: #1b1b1b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.entryTable {
+  width: 100%;
+  margin-bottom: 30px;
+  border-collapse: collapse;
+}
+
+.entryBtns {
+  text-align: center;
+}
+
+.entryBtns input {
+  width: 200px;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 1em;
+  margin: 0px 10px;
+}
+
+.entryBtns input:hover {
+  opacity: 0.7;
+}
